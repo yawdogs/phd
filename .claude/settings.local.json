@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:discovery.ucl.ac.uk)",
+      "Bash(pip install:*)",
+      "Bash(python:*)"
+    ]
+  }
+}
